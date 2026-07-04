@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Todo Dashboard</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>📝 Todo Dashboard</h2>
+
+    <h3 id="welcome"></h3>
+
+    <div class="input-box">
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Enter a new task">
+
+        <button
+            onclick="addTask()">
+            Add Task
+        </button>
+
+    </div>
+
+    <h4 id="count">
+        Total Tasks : 0
+    </h4>
+
+    <div id="tasks">
+
+    </div>
+
+    <button
+        class="logout-btn"
+        onclick="logout()">
+
+        Logout 🚪
+
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
